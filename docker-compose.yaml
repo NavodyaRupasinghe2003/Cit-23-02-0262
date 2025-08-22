@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  todo:
+    build: .
+    ports:
+      - "5000:5000"
+    volumes:
+      - todo-data:/data
+    restart: always
+    networks:
+      - todo-net
+
+volumes:
+  todo-data:
+
+networks:
+  todo-net:
