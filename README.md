@@ -103,22 +103,33 @@ Docker volume 'todo-data' created.
 
 Custom Docker image 'todo-app' built.
 
+
 ## Step 2: Run the application
 ./start-app.sh
+
 Starting To-Do App...
+
 The app is available at http://localhost:5000
+
 
 ## Step 3: Access the application
 Open a web browser at http://localhost:5000
+
 Add, view, and delete tasks using the web interface
+
 
 ## Step 4: Pause the application
 ./stop-app.sh
+
 Stopping To-Do App...
+
 Container stopped. Task data is preserved.
+
 
 ## Step 5: Delete all application resources
 ./remove-app.sh
+
 Removing Docker container, image, volume, and network...
+
 All resources removed.
 
