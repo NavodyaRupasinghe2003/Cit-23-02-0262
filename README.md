@@ -18,8 +18,6 @@ This is a simple To- Do List web application built using python Flask. It allows
 All data is storeed in a presistent Docker vilume, so it is not lost when the container is stopped or restared.
 
 
-
-
 # Network and Volume details 
 
 Network details 
@@ -35,17 +33,17 @@ Volume details
 - Description   - Stores application data persistently so tasks are retained even if containers are restarted.
 
 
- # Container Configuration 
+# Container Configuration 
 
-CONTAINER ID  -  8cee553fc707  
-COMMAND       - "python app.py"
-PORTS         - 0.0.0.0:5000-> 5000/tcp,[::]:5000->5000/tcp   (5000:5000)
-NAME          - todo-app
-Image    -      todo-app
-port     -      5000:5000
-volume   -      todo-data
-Network  -      todo-net 
-Restart Policy      -      unless-stopped
+ CONTAINER ID  -  8cee553fc707  
+ COMMAND       - "python app.py"
+ PORTS         - 0.0.0.0:5000-> 5000/tcp,[::]:5000->5000/tcp   (5000:5000)
+ NAME          - todo-app
+ Image    -      todo-app
+ port     -      5000:5000
+ volume   -      todo-data
+ Network  -      todo-net 
+ Restart Policy    -  unless-stopped
 
 Confugured via  'start-app.sh'  which ensures the container is run with the above settings.
 
