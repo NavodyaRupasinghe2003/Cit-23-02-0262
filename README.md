@@ -23,11 +23,11 @@ All data is storeed in a presistent Docker vilume, so it is not lost when the co
 # Network and Volume details 
 
 Network details 
-- NETWORK ID  - 339aee86ef43
-- NAME        - todo-net
-- DRIVER      - bridge 
-- SCOPE       - local
-- Description - Docker btidge network for communication
+NETWORK ID  - 339aee86ef43
+NAME        - todo-net
+DRIVER      - bridge 
+SCOPE       - local
+Description - Docker btidge network for communication
 
               
 
