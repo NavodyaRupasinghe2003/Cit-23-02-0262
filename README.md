@@ -20,14 +20,14 @@ All data is storeed in a presistent Docker vilume, so it is not lost when the co
 
 # Network and Volume details 
 
-Network details 
+## Network details 
 - NETWORK ID  - 339aee86ef43
 - NAME        - todo-net
 - DRIVER      - bridge 
 - SCOPE       - local
 - Description - Docker btidge network for communication
 
-Volume details
+## Volume details
 - DRIVER      - local          
 - VOLUME NAME   - todo-data             
 - Description   - Stores application data persistently so tasks are retained even if containers are restarted.
@@ -54,7 +54,7 @@ Confugured via  'start-app.sh'  which ensures the container is run with the abov
 
 Container Name  - todo-app
 
-##Role
+## Role
   - Runs the Flask-based TO do List web application.
   - Handles user inputs, displays the web interface, and stores task data using a Docker volume.
 
@@ -62,27 +62,27 @@ Container Name  - todo-app
 
 # Instructions:
 
-##How to Prepare the Application
+## How to Prepare the Application
 - Run the 'prepare-app.sh script to prepare the Docker-based TO Do List application.
 - This script creates the Docker network 'todo-net' for communication, sets up a named volume 'todo-data' to persists task data and builds a Docker image 'todo-app' using the Dockerfile.
 
-##How to Run the application 
+## How to Run the application 
 - Execute the start-app.sh script to start the application.
 - This script runs a Docker container bamed 'todo-app' based on the built image.
 - Port 5000 on the host is mapped to port 5000 in the container, allowing access throungh a web brower.
 - The container is connected to the 'todo-net network and uses the todo-data volume to ensure data persistence between sessions. 
 
-##How to puse the application 
+## How to puse the application 
 - Run the stop-app.sh script to puse the application without deleting any data.
 - The script stops the running container 'todo-app' but keeps the volume and network intact.
 - When restarted, previously entered tasks remain available in the persistent volume. 
 
-##How to Delete application
+## How to Delete application
 - Use the 'remove-app.sh script to completely remove the application and all assocoated resources.
 - This script deletes the Docker container, the image, the Docker network and the volume storing tast data.
 - This action permanenlty deletes all tasks and configurations. 
 
-##How to access the application via web browser
+## How to access the application via web browser
 - The application can accessed through a web browser at, 'http://localhost:5000'.
 
 
