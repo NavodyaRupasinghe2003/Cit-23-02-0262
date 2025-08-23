@@ -1,9 +1,9 @@
 # Deployment Requirements
 
--Docker  ( version 28.3.3, build 980b856)
--Docker Compose (version 1.29.2 )
--Git for cloning the repository 
--VMware with Ubuntu
+- Docker  ( version 28.3.3, build 980b856)
+- Docker Compose (version 1.29.2 )
+- Git for cloning the repository 
+- VMware with Ubuntu
 
 
 
@@ -22,15 +22,19 @@ All data is storeed in a presistent Docker vilume, so it is not lost when the co
 
 # Network and Volume details 
 
-# Network details 
-NETWORK ID             NAME           DRIVER            SCOPE              Description
-339aee86ef43           todo-net       bridge            local              Docker btidge network for communication
+Network details 
+- NETWORK ID  - 339aee86ef43
+- NAME        - todo-net
+- DRIVER      - bridge 
+- SCOPE       - local
+- Description - Docker btidge network for communication
+
+              
 
 # Volume details
- DRIVER                VOLUME NAME                Description 
- local                 todo-data                  Stores application data persistently so tasks are retained even if containers are restarted.
-
-
+ DRIVER      - local          
+ VOLUME NAME   - todo-data             
+ Description   - Stores application data persistently so tasks are retained even if containers are restarted.
 
 
  # Container Configuration 
