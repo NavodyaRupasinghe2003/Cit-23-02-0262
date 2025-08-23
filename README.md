@@ -52,10 +52,9 @@ Confugured via  'start-app.sh'  which ensures the container is run with the abov
 
 # List of container and their roles.
 
-## Container Name  
-todo-app
+Container Name  - todo-app
 
-## Role
+Role
   - Runs the Flask-based TO do List web application.
   - Handles user inputs, displays the web interface, and stores task data using a Docker volume.
 
