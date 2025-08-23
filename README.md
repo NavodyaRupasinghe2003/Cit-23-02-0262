@@ -23,25 +23,24 @@ All data is storeed in a presistent Docker vilume, so it is not lost when the co
 # Network and Volume details 
 
 Network details 
-NETWORK ID  - 339aee86ef43
-NAME        - todo-net
-DRIVER      - bridge 
-SCOPE       - local
-Description - Docker btidge network for communication
+- NETWORK ID  - 339aee86ef43
+- NAME        - todo-net
+- DRIVER      - bridge 
+- SCOPE       - local
+- Description - Docker btidge network for communication
 
-              
-
-# Volume details
- DRIVER      - local          
- VOLUME NAME   - todo-data             
- Description   - Stores application data persistently so tasks are retained even if containers are restarted.
+Volume details
+- DRIVER      - local          
+- VOLUME NAME   - todo-data             
+- Description   - Stores application data persistently so tasks are retained even if containers are restarted.
 
 
  # Container Configuration 
 
- CONTAINER ID                IMAGE                COMMAND                 PORTS                                              NAME
- 8cee553fc707                todo-app             "python app.py"         0.0.0.0:5000-> 5000/tcp,[::]:5000->5000/tcp        todo-app   
-
+CONTAINER ID  -  8cee553fc707  
+COMMAND       - "python app.py"
+PORTS         - 0.0.0.0:5000-> 5000/tcp,[::]:5000->5000/tcp   (5000:5000)
+NAME          - todo-app
 Image    -      todo-app
 port     -      5000:5000
 volume   -      todo-data
