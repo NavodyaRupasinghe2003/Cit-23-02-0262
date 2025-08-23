@@ -1,8 +1,9 @@
 # Deployment Requirements
-Docker 
-Docker Compose
-Git for cloning the repository 
-VMware with Ubuntu
+
+-Docker  ( version 28.3.3, build 980b856)
+-Docker Compose (version 1.29.2 )
+-Git for cloning the repository 
+-VMware with Ubuntu
 
 
 
