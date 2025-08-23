@@ -93,11 +93,15 @@ todo-app
 
 ## Step 1: Create application resources
 
- // ./prepare-app.sh
-// Preparing To-Do App...
-// Docker network 'todo-net' created.
-// Docker volume 'todo-data' created.
-// Custom Docker image 'todo-app' built.
+./prepare-app.sh
+
+Preparing To-Do App...
+
+Docker network 'todo-net' created.
+
+Docker volume 'todo-data' created.
+
+Custom Docker image 'todo-app' built.
 
 ## Step 2: Run the application
 ./start-app.sh
